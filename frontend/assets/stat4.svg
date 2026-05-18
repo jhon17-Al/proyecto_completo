@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210">
+  <rect width="400" height="210" fill="#eef2f7"/>
+  <text x="20" y="28" font-family="Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#142243">Desempeño por Local</text>
+  <!-- donut chart (aproximado con arcos) -->
+  <!-- segmento 1 — 30% -->
+  <path d="M200,105 L200,42 A63,63 0 0,1 255,74 Z" fill="#142243"/>
+  <!-- segmento 2 — 22% -->
+  <path d="M200,105 L255,74 A63,63 0 0,1 255,136 Z" fill="#1e3564"/>
+  <!-- segmento 3 — 18% -->
+  <path d="M200,105 L255,136 A63,63 0 0,1 200,168 Z" fill="#4f9ef0"/>
+  <!-- segmento 4 — 15% -->
+  <path d="M200,105 L200,168 A63,63 0 0,1 155,152 Z" fill="#2a4a8a"/>
+  <!-- segmento 5 — 10% -->
+  <path d="M200,105 L155,152 A63,63 0 0,1 140,105 Z" fill="#7ab4f5"/>
+  <!-- segmento 6 — 5% -->
+  <path d="M200,105 L140,105 A63,63 0 0,1 155,58 Z" fill="#9ecbf9"/>
+  <!-- segmento 7 — rest -->
+  <path d="M200,105 L155,58 A63,63 0 0,1 200,42 Z" fill="#bcdcfc"/>
+  <!-- donut hole -->
+  <circle cx="200" cy="105" r="35" fill="#eef2f7"/>
+  <text x="200" y="109" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#142243" text-anchor="middle">Locales</text>
+  <!-- leyenda -->
+  <rect x="285" y="48"  width="10" height="10" rx="2" fill="#142243"/>
+  <text x="300" y="57" font-family="Segoe UI,sans-serif" font-size="9" fill="#142243">Norte (30%)</text>
+  <rect x="285" y="64"  width="10" height="10" rx="2" fill="#1e3564"/>
+  <text x="300" y="73" font-family="Segoe UI,sans-serif" font-size="9" fill="#142243">Sur (22%)</text>
+  <rect x="285" y="80"  width="10" height="10" rx="2" fill="#4f9ef0"/>
+  <text x="300" y="89" font-family="Segoe UI,sans-serif" font-size="9" fill="#142243">Este (18%)</text>
+  <rect x="285" y="96"  width="10" height="10" rx="2" fill="#2a4a8a"/>
+  <text x="300" y="105" font-family="Segoe UI,sans-serif" font-size="9" fill="#142243">Oeste (15%)</text>
+  <rect x="285" y="112" width="10" height="10" rx="2" fill="#7ab4f5"/>
+  <text x="300" y="121" font-family="Segoe UI,sans-serif" font-size="9" fill="#142243">Centro (10%)</text>
+  <rect x="285" y="128" width="10" height="10" rx="2" fill="#9ecbf9"/>
+  <text x="300" y="137" font-family="Segoe UI,sans-serif" font-size="9" fill="#142243">Plaza (5%)</text>
+  <rect x="285" y="144" width="10" height="10" rx="2" fill="#bcdcfc"/>
+  <text x="300" y="153" font-family="Segoe UI,sans-serif" font-size="9" fill="#142243">Mercado</text>
+</svg>

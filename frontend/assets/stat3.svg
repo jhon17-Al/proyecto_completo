@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210">
+  <rect width="400" height="210" fill="#eef2f7"/>
+  <text x="20" y="28" font-family="Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#142243">Tendencia Mensual</text>
+  <!-- axes -->
+  <line x1="50" y1="35" x2="50" y2="170" stroke="#142243" stroke-width="2"/>
+  <line x1="50" y1="170" x2="380" y2="170" stroke="#142243" stroke-width="2"/>
+  <!-- grid -->
+  <line x1="50"  y1="60"  x2="380" y2="60"  stroke="#d1d5db" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="50"  y1="90"  x2="380" y2="90"  stroke="#d1d5db" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="50"  y1="120" x2="380" y2="120" stroke="#d1d5db" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="50"  y1="150" x2="380" y2="150" stroke="#d1d5db" stroke-width="1" stroke-dasharray="4,4"/>
+  <!-- area fill -->
+  <path d="M60,145 C90,130 115,155 145,110 C175,65 200,80 230,55
+           C260,30 285,70 315,50 C345,30 360,45 375,40
+           L375,170 L60,170 Z"
+        fill="rgba(20,34,67,0.12)"/>
+  <!-- line -->
+  <path d="M60,145 C90,130 115,155 145,110 C175,65 200,80 230,55
+           C260,30 285,70 315,50 C345,30 360,45 375,40"
+        fill="none" stroke="#142243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- accent line (second series) -->
+  <path d="M60,160 C90,155 115,148 145,140 C175,132 200,125 230,115
+           C260,105 285,100 315,90 C345,80 360,75 375,70"
+        fill="none" stroke="#4f9ef0" stroke-width="2" stroke-dasharray="6,3" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- dots -->
+  <circle cx="60"  cy="145" r="4" fill="#142243"/>
+  <circle cx="145" cy="110" r="4" fill="#142243"/>
+  <circle cx="230" cy="55"  r="4" fill="#142243"/>
+  <circle cx="315" cy="50"  r="4" fill="#142243"/>
+  <circle cx="375" cy="40"  r="5" fill="#4f9ef0"/>
+  <!-- x labels -->
+  <text x="60"  y="185" font-family="Segoe UI,sans-serif" font-size="9" fill="#6b7280" text-anchor="middle">ENE</text>
+  <text x="115" y="185" font-family="Segoe UI,sans-serif" font-size="9" fill="#6b7280" text-anchor="middle">FEB</text>
+  <text x="170" y="185" font-family="Segoe UI,sans-serif" font-size="9" fill="#6b7280" text-anchor="middle">MAR</text>
+  <text x="225" y="185" font-family="Segoe UI,sans-serif" font-size="9" fill="#6b7280" text-anchor="middle">ABR</text>
+  <text x="280" y="185" font-family="Segoe UI,sans-serif" font-size="9" fill="#6b7280" text-anchor="middle">MAY</text>
+  <text x="335" y="185" font-family="Segoe UI,sans-serif" font-size="9" fill="#6b7280" text-anchor="middle">JUN</text>
+</svg>

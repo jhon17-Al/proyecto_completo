@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — Integrado2</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/x-icon" href="/assets/img/logo-gco.png">
+</head>
+<body class="dashboard-page">
+
+    <!-- ======================================================
+         HEADER
+    ====================================================== -->
+    <header class="dashboard-header">
+        <div class="header-brand">
+                <img class="brand-icon" src="/assets/img/logo-gco.png" alt="">
+        </div>
+
+        <div class="header-right">
+            <div class="user-info">
+                <div class="user-name"  id="headerUsername">—</div>
+                <div class="user-email" id="headerEmail">—</div>
+            </div>
+            <button class="btn-logout" onclick="Api.logout()">Cerrar sesión</button>
+        </div>
+    </header>
+    <div >
+        <img src="/assets/img/marcas.jpeg" alt="" class="marcas">
+    </div>
+
+    <!-- ======================================================
+         BODY
+    ====================================================== -->
+    <div class="dashboard-body">
+
+        <!-- TOGGLE SWITCH -->
+        <div class="toggle-container">
+            <div class="toggle-track">
+                <div class="toggle-thumb active" id="thumbVentas"
+                     onclick="switchTab('ventas')">
+                    Registro de Ventas
+                </div>
+                <div class="toggle-thumb" id="thumbEstadisticas"
+                     onclick="switchTab('estadisticas')">
+                    Estadísticas
+                </div>
+            </div>
+        </div>
+
+        <!-- ================================================
+             SECCIÓN: REGISTRO DE VENTAS
+        ================================================ -->
+        <div id="secVentas" class="section active">
+            <div class="ventas-card">
+                <h2 class="section-title">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9
+                                 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5
+                                 16.1 6.1 17 7 17h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63H19c.75
+                                 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0023.25 4H5.21l-.94-2H1zm16 16c-1.1
+                                 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+                    </svg>
+                    Registrar Venta
+                </h2>
+
+                <form id="ventaForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="vendedor">Vendedor</label>
+                            <select id="vendedor">
+                                <option value="">Seleccionar vendedor...</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="fechaVenta">Fecha de Venta</label>
+                            <input type="date" id="fechaVenta">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="local">Local</label>
+                            <select id="local">
+                                <option value="">Seleccionar local...</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="producto">Producto</label>
+                            <select id="producto">
+                                <option value="">Seleccionar producto...</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="valorTotal">Valor Total</label>
+                        <input type="number" id="valorTotal"
+                               placeholder="0.00" step="0.01" min="0.01">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" id="ventaBtn">
+                        Registrar Venta
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- ================================================
+             SECCIÓN: ESTADÍSTICAS
+        ================================================ -->
+        <div id="secEstadisticas" class="section">
+            <div class="stats-header">
+                <h2>Estadísticas de Ventas</h2>
+                <p>Resumen visual del desempeño comercial</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <img src="assets/graficas/tortas_vendedores.png" alt="grafica circular de vendedores">
+                    <div class="stat-card-label">Grafica de Vendedores</div>
+                </div>
+                <div class="stat-card">
+                    <img src="assets/graficas/ventas_por_vendedores.png" alt="Grafica de barras por vendedores">
+                    <div class="stat-card-label">Grafica de barras por vendedores</div>
+                </div>
+                <div class="stat-card">
+                    <img src="assets/graficas/ventas_febrero.png" alt="Graficas de ventas por mes">
+                    <div class="stat-card-label">Graficas de ventas por mes</div>
+                </div>
+                <div class="stat-card">
+                    <img src="assets/graficas/ventas_por_talla.png" alt="Graficas por tallas  ">
+                    <div class="stat-card-label">Graficas por tallas    </div>
+                </div>
+            </div>
+        </div>
+
+    </div><!-- /dashboard-body -->
+
+    <script src="js/api.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
